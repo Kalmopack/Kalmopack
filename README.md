@@ -1,4 +1,4 @@
-<div align="center">
+ <div align="center">
 
 <img src="https://media1.tenor.com/m/Y0-S6VnzDHIAAAAd/joker-persona-5.gif" width="100%">
 
@@ -21,7 +21,7 @@ Tenho interesse em programação, desenvolvimento de software e hardware. Gosto 
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,cs,python,git,github,vscode&theme=dark">
+<img src="https://skillicons.dev/icons?i=html,c,cpp,cs,python&theme=dark">
 
 </div>
 
