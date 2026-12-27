@@ -1,16 +1,53 @@
-## Hi there 👋
+ <div align="center">
 
-<!--
-**Kalmopack/Kalmopack** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://media1.tenor.com/m/Y0-S6VnzDHIAAAAd/joker-persona-5.gif" width="100%">
 
-Here are some ideas to get you started:
+# RENAN
+### PHANTOM THIEVES DATABASE
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+`ACCESS GRANTED` // `USER ONLINE`
+
+</div>
+
+---
+
+## 🎭 ABOUT ME
+
+Olá! Meu nome é Renan e atualmente curso Ciência da Computação.
+
+Tenho interesse em programação, desenvolvimento de software e hardware. Gosto de criar projetos próprios e aprender novas tecnologias na prática.
+
+## 💻 SKILLS
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,cs,python,git,github,vscode&theme=dark">
+
+</div>
+
+## 🃏 PROJECTS
+
+**2D GAME PROJECT**
+
+Jogo 2D desenvolvido em Python e HTML Canvas, com combate, inimigos, habilidades e animações.
+
+## 🎯 OBJECTIVES
+
+- Aprimorar minhas habilidades em programação.
+- Aprofundar meus conhecimentos em Python e C#.
+- Explorar novas tecnologias e ferramentas.
+- Desenvolver projetos pessoais.
+- Aprofundar meus conhecimentos em hardware.
+- Continuar evoluindo na área da computação.
+
+---
+
+<div align="center">
+
+<img src="https://media1.tenor.com/m/XChaU3lBJrUAAAAd/persona-5.gif" width="85%">
+
+# TAKE YOUR HEART.
+
+`THE MISSION IS NOT OVER YET.`
+
+</div>
