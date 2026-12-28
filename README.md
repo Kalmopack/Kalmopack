@@ -1,6 +1,6 @@
  <div align="center">
 
-<img src="https://media1.tenor.com/m/Y0-S6VnzDHIAAAAd/joker-persona-5.gif" width="100%">
+<img src="https://media1.tenor.com/m/Y0-S6VnzDHIAAAAC/joker-persona-5.gif" width="30%">
 
 # RENAN
 ### PHANTOM THIEVES DATABASE
@@ -44,7 +44,7 @@ Jogo 2D desenvolvido em Python e HTML Canvas, com combate, inimigos, habilidades
 
 <div align="center">
 
-<img src="https://media1.tenor.com/m/XChaU3lBJrUAAAAd/persona-5.gif" width="85%">
+<img src="https://media1.tenor.com/m/XChaU3lBJrUAAAAd/persona-5.gif" width="30%">
 
 # TAKE YOUR HEART.
 
