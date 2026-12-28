@@ -29,6 +29,8 @@ Tenho interesse em programação, desenvolvimento de software e hardware. Gosto 
 
 **2D GAME PROJECT**
 
+[🔗 Acessar repositório](https://github.com/Kalmopack/The-Lucas-Project)
+
 Jogo 2D desenvolvido em Python e HTML Canvas, com combate, inimigos, habilidades e animações.
 
 ## 🎯 OBJECTIVES
