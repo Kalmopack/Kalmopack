@@ -21,7 +21,7 @@ Tenho interesse em programação, desenvolvimento de software e hardware. Gosto 
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,c,cpp,cs,python&theme=dark">
+<img src="https://skillicons.dev/icons?i=python,c,cpp,cs,html,css&theme=dark">
 
 </div>
 
@@ -31,7 +31,7 @@ Tenho interesse em programação, desenvolvimento de software e hardware. Gosto 
 
 [🔗 Acessar repositório](https://github.com/Kalmopack/The-Lucas-Project)
 
-Jogo 2D desenvolvido em Python e HTML Canvas, com combate, inimigos, habilidades e animações.
+Jogo 2D desenvolvido em Python e HTML, com combate, inimigos, habilidades e animações.
 
 ## 🎯 OBJECTIVES
 
